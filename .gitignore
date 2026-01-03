@@ -1,0 +1,11 @@
+# Ignore config files
+global.properties
+logging.txt
+
+# Maven
+target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
